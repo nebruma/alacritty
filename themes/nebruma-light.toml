@@ -1,0 +1,70 @@
+# Nebruma Light for Alacritty
+# Generated from @nebruma/palette v0.1.0 — do not edit by hand.
+
+[colors.primary]
+background = "#f5f3fa"
+foreground = "#26213a"
+dim_foreground = "#4a4560"
+bright_foreground = "#120f1d"
+
+[colors.cursor]
+text = "#f5f3fa"
+cursor = "#26213a"
+
+[colors.vi_mode_cursor]
+text = "#f5f3fa"
+cursor = "#8a2fc2"
+
+[colors.search.matches]
+foreground = "#26213a"
+background = "#dac9b4"
+
+[colors.search.focused_match]
+foreground = "#f5f3fa"
+background = "#935c00"
+
+[colors.footer_bar]
+foreground = "#4a4560"
+background = "#ece9f3"
+
+[colors.hints.start]
+foreground = "#f5f3fa"
+background = "#935c00"
+
+[colors.hints.end]
+foreground = "#26213a"
+background = "#dfdbea"
+
+[colors.selection]
+text = "#26213a"
+background = "#d9dcf2"
+
+[colors.normal]
+black = "#4a4560"
+red = "#c81a48"
+green = "#06784f"
+yellow = "#ad4a0c"
+blue = "#6a4cd8"
+magenta = "#b0249f"
+cyan = "#00727c"
+white = "#cfcadf"
+
+[colors.bright]
+black = "#625c7d"
+red = "#b0173f"
+green = "#056a46"
+yellow = "#935c00"
+blue = "#8a2fc2"
+magenta = "#b82a72"
+cyan = "#0b67a6"
+white = "#dfdbea"
+
+[colors.dim]
+black = "#7a768b"
+red = "#d5577a"
+green = "#499a7f"
+yellow = "#c1794f"
+blue = "#917be2"
+magenta = "#c35eb8"
+cyan = "#45969f"
+white = "#dad5e7"
